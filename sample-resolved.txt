@@ -1,0 +1,27 @@
+IT SUPPORT  /  CASE REPORT   v1.1
+
+Incident ID: INC-8AB0A1B20C70
+Exported · Asia/Riyadh: 2026-12-26T17:18:59+03:00
+Started · Asia/Riyadh: 2026-12-26T17:18:59+03:00
+Category: Windows
+Scenario: Second display is blank
+Status: Resolved
+Diagnostic duration: 0.0 s
+Checks recorded: 4/4
+Unrecorded checks: 0
+Diagnostic results: [Pass] The monitor shows its own menu.
+[Pass] The selected input matches the cable.
+[Pass] The cable and dock are seated.
+[Pass] Windows lists both displays.
+Checks ever marked Fail: 2
+Suspected root cause: Input mismatch
+Possible causes · unconfirmed: Power, incorrect input, dock connection or display detection.
+Recommended actions: [Done] Ask the user to confirm the correct source.
+Technician findings: Synthetic training only. Panel menu visible, wrong source selected.
+Resolution notes: User selected the connected input.
+Verification procedure: Confirm a test window is visible on the second screen after the approved correction.
+Retest results: A test window appeared on the second display on two attempts.
+Successful retest confirmed: Yes
+Escalation criteria: No monitor menu, damaged connector or absent display on a known-good path.
+Escalation contact: Desktop support
+Documentation completeness: 4/4 narrative fields filled

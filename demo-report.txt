@@ -1,0 +1,27 @@
+IT SUPPORT  /  CASE REPORT   v1.1
+
+Incident ID: INC-6101651A7FBA
+Exported · Asia/Riyadh: 2026-12-26T17:18:59+03:00
+Started · Asia/Riyadh: 2026-12-26T17:18:59+03:00
+Category: IP cameras
+Scenario: Suspected IP conflict
+Status: Escalated
+Diagnostic duration: 0.0 s
+Checks recorded: 3/4
+Unrecorded checks: 1
+Diagnostic results: [Pass] Only the reported channels are affected.
+[Fail] Each camera has a unique inventory address.
+[Pass] The recorded device identity matches inventory.
+[Pending] Recorder status remains stable.
+Checks ever marked Fail: 2
+Suspected root cause: Possible duplicate allocation or stale inventory.
+Possible causes · unconfirmed: Duplicate allocation, stale inventory, recent replacement or a link flap.
+Recommended actions: [Review] Ask the network owner to validate the duplicate allocation.
+Technician findings: Synthetic training only. Two inventory rows share an address. No configuration was changed.
+Resolution notes: Not recorded
+Verification procedure: After owner correction, verify unique assignments and stable channel identities through the prior failure interval.
+Retest results: Not recorded
+Successful retest confirmed: No
+Escalation criteria: Conflicting identities, repeated drops or incomplete inventory. A cache entry alone is insufficient.
+Escalation contact: Network / CCTV
+Documentation completeness: 2/4 narrative fields filled

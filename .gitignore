@@ -1,0 +1,13 @@
+__pycache__/
+reports/
+study-results.csv
+tmp*/
+.venv/
+*.py[cod]
+
+study-v11.csv
+.env*
+*.key
+*.pem
+*.lnk
+*.zip

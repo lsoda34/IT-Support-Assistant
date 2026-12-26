@@ -1,0 +1,2 @@
+# No PyPI packages are needed for the application, tests, or human study timer.
+# Use Python 3.10+ with Tcl/Tk 8.6. Optional screenshot utility only: Pillow >= 11.2.1 (Windows).
